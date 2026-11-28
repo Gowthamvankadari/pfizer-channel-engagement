@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims desk</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Channel desk</h1>
+  <a class="on" href="/index.html">Claims desk</a>
+  <a href="/planner.html">Supply planning</a>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>Claim email</h2>
+      <label for="sample">Load a sample email</label>
+      <select id="sample"><option value="">Loading...</option></select>
+      <label for="stockist">Stockist code</label>
+      <input id="stockist" placeholder="e.g. STK0117">
+      <label for="date">Received on (dd-mm-yyyy)</label>
+      <input id="date" placeholder="e.g. 16-10-2026">
+      <label for="subject">Subject</label>
+      <input id="subject">
+      <label for="body">Email text</label>
+      <textarea id="body" placeholder="Paste the email here"></textarea>
+      <p class="row" style="margin-top:12px"><button class="primary" id="run">Run</button><button id="clear">Clear</button></p>
+      <p class="hint">Nothing is sent or credited from this page. A person at Commercial Finance decides.</p>
+    </div>
+    <div class="card">
+      <h2>Your decisions this session</h2>
+      <table class="log" id="log"><tbody><tr><td class="hint">None yet. They are kept in this browser tab only.</td></tr></tbody></table>
+      <p><button id="download" disabled>Download as CSV</button></p>
+    </div>
+  </section>
+  <section id="result" aria-live="polite">
+    <div class="state">Pick a sample email or paste one, then press Run.</div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

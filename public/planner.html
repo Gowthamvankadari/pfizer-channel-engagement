@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supply planning</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Channel desk</h1>
+  <a href="/index.html">Claims desk</a>
+  <a class="on" href="/planner.html">Supply planning</a>
+</header>
+<main class="wide">
+  <p><button class="primary" id="run">Run the weekly review</button>
+  <span class="hint">Reads the latest stock snapshot. It only proposes: nothing moves until the planner and the Head of Supply Chain approve.</span></p>
+  <div id="result" aria-live="polite"><div class="state">Press the button to run the review.</div></div>
+</main>
+<script src="/planner.js"></script>
+</body>
+</html>
